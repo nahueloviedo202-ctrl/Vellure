@@ -16,7 +16,7 @@
           "type": "text",
           "name": "t:names.title",
           "settings": {
-            "text": "<h1>{{ closest.page.title }}</h1>",
+            "text": "<h1>CONTACT</h1>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "center",
@@ -43,7 +43,7 @@
           "type": "text",
           "name": "t:names.text",
           "settings": {
-            "text": "<p><strong>Business Name:</strong> ECOMHAWKINS LLC</p><p>Billing Descriptor:&nbsp;vellureshop.com</p><p><strong>Address:</strong><br/>4286 NISBET PL, MACON, GA, &nbsp;31206-4859</p><p><strong>Email:</strong> <a href=\"mailto:info@vellureshop.com\" target=\"_blank\" title=\"mailto:info@vellureshop.com\">info@vellureshop.com</a><br/><strong>Phone:</strong> +1 762-320-5294</p>",
+            "text": "<p><strong>Business Name:</strong> ECOMHAWKINS LLC</p><p>Billing Descriptor:&nbsp;vellure-shopping.com</p><p><strong>Address:</strong><br/>4286 NISBET PL, MACON, GA, &nbsp;31206-4859</p><p><strong>Email:</strong> <a href=\"mailto:info@vellureshop.com\" target=\"_blank\" title=\"mailto:info@vellureshop.com\">info@</a>vellure-shopping.com<br/><strong>Phone:</strong> +1 762-320-5294</p>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
