@@ -238,7 +238,7 @@
                   "type": "text",
                   "name": "t:names.text",
                   "settings": {
-                    "text": "<p>vellure-shopping.com</p>",
+                    "text": "<p>vellureshop.com</p>",
                     "width": "fit-content",
                     "max_width": "normal",
                     "alignment": "left",
